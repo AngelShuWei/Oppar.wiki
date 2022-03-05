@@ -41,13 +41,13 @@ Users can view comments
 * `GET /api/photos/:photoId`
 
 Users can create, view, edit, and delete comments
-* `POST /api/comments`
+* `POST /api/photos/:photoId`
 
 Users can edit comments
-* `PATCH /api/coments/:commentId`
+* `PATCH /api/photos/:photoId`
 
 Users can delete comments
-* `DELETE /api/comments/:commentId`
+* `DELETE /api/photos/:photoId`
 
 ## Favorites
 Users can view favorites

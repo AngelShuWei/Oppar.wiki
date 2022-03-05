@@ -38,8 +38,7 @@ Users can delete albums
 
 ## Comments
 Users can view comments
-* `GET /api/comments`
-* `GET /api/comments/:commentId`
+* `GET /api/photos/:photoId`
 
 Users can create, view, edit, and delete comments
 * `POST /api/comments`
@@ -51,6 +50,9 @@ Users can delete comments
 * `DELETE /api/comments/:commentId`
 
 ## Favorites
-Users can create and delete favorites
-* `GET /`
-
+Users can view favorites
+* `GET /api/favorites/`
+Users can create favorites
+* `GET /api/photos/:photoId`
+Users can create favorites
+* `GET /api/photos/:photoId`

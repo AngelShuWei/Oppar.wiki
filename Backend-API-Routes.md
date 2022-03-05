@@ -1,56 +1,56 @@
 ## Users
 Unregistered users can signup for an account with the signup link
-`POST /signup`
+* `POST /signup`
 
 Registered users can log in
-`POST /login`
+* `POST /login`
 
 Logged in users can logout
-`POST /logout`
+* `POST /logout`
 
 ## Photos
 Users can view photos
-`GET /api/photos`
-`GET /api/photos/:photoId`
+* `GET /api/photos`
+* `GET /api/photos/:photoId`
 
 Users can create photos
-`POST /api/photos`
+* `POST /api/photos`
 
 Users can edit photos
-`PATCH /api/photos/:photoId`
+* `PATCH /api/photos/:photoId`
 
 Users can delete photos
-`DELETE /api/photos/:photoId`
+* `DELETE /api/photos/:photoId`
 
 ## Albums
 Users can view albums
-`GET /api/albums`
-`GET /api/albums/:albumId`
+* `GET /api/albums`
+* `GET /api/albums/:albumId`
 
 Users can create albums
-`POST /api/albums`
+* `POST /api/albums`
 
 Users can edit albums
-`PATCH /api/albums/:albumId`
+* `PATCH /api/albums/:albumId`
 
 Users can delete albums
-`DELETE /api/albums/:albumId`
+* `DELETE /api/albums/:albumId`
 
 ## Comments
 Users can view comments
-`GET /api/comments`
-`GET /api/comments/:commentId`
+* `GET /api/comments`
+* `GET /api/comments/:commentId`
 
 Users can create, view, edit, and delete comments
-`POST /api/comments`
+* `POST /api/comments`
 
 Users can edit comments
-`PATCH /api/coments/:commentId`
+* `PATCH /api/coments/:commentId`
 
 Users can delete comments
-`DELETE /api/comments/:commentId`
+* `DELETE /api/comments/:commentId`
 
 ## Favorites
 Users can create and delete favorites
-`GET /`
+* `GET /`
 

@@ -1,4 +1,4 @@
-# Users
+## Users
 Unregistered users can signup for an account with the signup link
 # POST /signup
 
@@ -6,7 +6,7 @@ Registered users can log in
 # POST /login
 
 Logged in users can logout
-## POST /logout
+# POST /logout
 
 ## Photos
 Users can view photos

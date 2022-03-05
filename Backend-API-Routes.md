@@ -54,7 +54,7 @@ Users can view favorites
 * `GET /api/favorites/`
 
 Users can create favorites
-* `GET /api/photos/:photoId`
+* `POST /api/photos/:photoId`
 
-Users can create favorites
-* `GET /api/photos/:photoId`
+Users can delete favorites
+* `DELETE /api/photos/:photoId`

@@ -52,7 +52,9 @@ Users can delete comments
 ## Favorites
 Users can view favorites
 * `GET /api/favorites/`
+
 Users can create favorites
 * `GET /api/photos/:photoId`
+
 Users can create favorites
 * `GET /api/photos/:photoId`

@@ -3,8 +3,8 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (i.e. albums and comments).
-* Logged in users are directed to their profile page which displays their movies.
-* Logged out users are directed to a page displaying several recent movies.
+* Logged in users are redirected to their logged in homepage.
+* Logged out users are redirected to landing page.
 
 ## 2. Hosting on Heroku
 

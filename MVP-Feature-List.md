@@ -10,8 +10,8 @@
 
 ## 3. Photos
 * All users can view all photos
-* All users can see descriptions for each movie
-* All users can see comments for each movie
+* All users can see descriptions for each photo
+* All users can see comments for each photo
 
 ## 4. Albums
 * Logged in users can create their own albums

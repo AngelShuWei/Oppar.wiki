@@ -1,1 +1,1 @@
-![](https://github.com/jdrichardsappacad/mod-5-extra-resources/blob/main/assets/dbschemas/flickr.jpg?raw=true)
+![FlickrSchema](https://user-images.githubusercontent.com/92352042/156904399-93fe4fdf-77df-4739-91fa-4ac2d2d46768.PNG)

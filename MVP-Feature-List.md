@@ -2,7 +2,7 @@
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (i.e. albums and comments).
+* Users can't use certain features without logging in (i.e. liking and commenting on photos).
 * Logged in users are redirected to their logged in homepage.
 * Logged out users are redirected to landing page.
 
@@ -10,20 +10,20 @@
 
 ## 3. Photos
 * All users can view all photos
-* All users can see descriptions for each photo
-* All users can see comments for each photo
+* Logged in users can view descriptions for each photo
+* Logged in users can view and leave comments for each photo
+* Logged in users can like photos
 
-## 4. Albums
-* Logged in users can create their own albums
-* Logged in users can add, edit, or delete albums
+## 4. Likes
+* Logged in users can like and unlike photos
 
 ## 5. Comments
-* All users can view all comments
+* Logged in users can view all comments
 * Logged in users can create, edit, or delete their own comments
 
-## 6. Favorites
-* Logged in users add photos to their favorites
-* Logged in users remove photos from their favorites
+## 6. Following & Photo feed
+* Logged in users can follow and unfollow others and be followed and unfollowed by other users
+* Logged in users can view their photo feed
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
@@ -36,8 +36,5 @@
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
-* Search Bar
-* Tags
-* Follows
-* AWS Upload
-* Google Maps
+* Direct messaging
+* Hashtags

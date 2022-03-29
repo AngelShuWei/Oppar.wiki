@@ -2,7 +2,7 @@
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (i.e. liking and commenting on photos).
+* Users can't use certain features without logging in (i.e. albums and photostream).
 * Logged in users are redirected to their logged in homepage.
 * Logged out users are redirected to landing page.
 
@@ -10,18 +10,19 @@
 
 ## 3. Photos
 * All users can view all photos
-* Logged in users can view descriptions for each photo
+* All users can view descriptions for each photo
 * Logged in users can view and leave comments for each photo
 * Logged in users can like photos
 
-## 4. Likes
-* Logged in users can like and unlike photos
+## 4. Albums
+* Logged in users can view their own album
+* Logged in users can create, edit, or delete their own albums
 
 ## 5. Comments
 * Logged in users can view all comments
 * Logged in users can create, edit, or delete their own comments
 
-## 6. Following & Photo feed
+## 6. Tags
 * Logged in users can follow and unfollow others and be followed and unfollowed by other users
 * Logged in users can view their photo feed
 

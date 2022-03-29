@@ -22,9 +22,8 @@
 * Logged in users can view all comments
 * Logged in users can create, edit, or delete their own comments
 
-## 6. Tags
-* Logged in users can follow and unfollow others and be followed and unfollowed by other users
-* Logged in users can view their photo feed
+## 6. Favorites
+* Logged in users can favorite and unfavorite photos
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
